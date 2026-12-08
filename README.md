@@ -124,6 +124,12 @@ To deliver reliable, full-screen accountability alarms, Callminder requires:
 
 ---
 
+
+## 📽️ Reference video
+https://github.com/user-attachments/assets/9d8a20d7-1edb-4196-abd6-c0b18778184d
+
+---
+
 ## 📄 License
 
 This project was built as a prototype for the **Google Solution Challenge 2026** and is distributed under the **MIT License**.
@@ -151,8 +157,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-
-## 📽️ Reference video
-https://github.com/user-attachments/assets/9d8a20d7-1edb-4196-abd6-c0b18778184d
 
 
