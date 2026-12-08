@@ -130,6 +130,14 @@ https://github.com/user-attachments/assets/9d8a20d7-1edb-4196-abd6-c0b18778184d
 
 ---
 
+## 👥 Team
+
+- **Johane E Kuro** ([@kurocancer](https://github.com/kurocancer))
+- **Devisaran** ([@saran729](https://github.com/saran729))
+- **Abinandan** ([@abhinandanc21](https://github.com/abhinandanc21))
+
+---
+
 ## 📄 License
 
 This project was built as a prototype for the **Google Solution Challenge 2026** and is distributed under the **MIT License**.
