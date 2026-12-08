@@ -19,7 +19,4 @@ Callminder is not just another to-do list. It is a social accountability network
 * **AI Integration:** Llama 3 (via Groq/OpenRouter) for natural language processing
 * **Native Android:** `fullScreenIntent` and WakeLock management for aggressive alarm delivery.
 
-## ⚙️ Installation & Setup
 
-1. **Clone the repository**
- 
